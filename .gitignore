@@ -1,0 +1,6 @@
+.vscode/
+build/tmp/
+build/sstate-cache/
+build/downloads/
+build/cache/
+build/*log
